@@ -1,0 +1,1 @@
+![Test](images/new_naming_convention.png)
